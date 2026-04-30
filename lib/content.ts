@@ -51,11 +51,14 @@ export const RELEASES = [
     spotify: "https://open.spotify.com/artist/",
     apple: "https://music.apple.com/us/artist/shevyn-roberts",
   },
-  {
-    title: "Levitating (Remix)",
-    image: "/images/cover-levitating-remix.png",
-    spotify: "https://open.spotify.com/artist/",
-    apple: "https://music.apple.com/us/artist/shevyn-roberts",
+  { 
+    {
+       title: "SOMEONE ELSE'S SON",
+       image: "/images/ECE5CF0B-CF7E-4202-BA7F-9B931CD19A60 (2).png",
+       spotify: "http://googleusercontent.com/spotify.com/37",
+       apple: "https://music.apple.com/us/album/someone-elses-son/1721543821?i=1721543822",
+},
+    
   },
   {
     title: "If I Had It My Way",
