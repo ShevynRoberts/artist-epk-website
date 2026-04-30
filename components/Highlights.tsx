@@ -17,6 +17,9 @@ const ICONS: Record<string, JSX.Element> = {
   "Live Performance": (
     <path d="M4 21V8a8 8 0 0116 0v13M4 21h16M9 21v-6h6v6" />
   ),
+  "Award-Winning Songwriter": (
+    <path d="M12 3l2.6 5.3 5.9.9-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.9L12 3z" />
+  ),
 };
 
 export default function Highlights() {

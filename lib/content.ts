@@ -4,8 +4,7 @@ export const SITE = {
   url: "https://shevynroberts.net",
   bookingEmail: "booking@shevynroberts.net",
   pressEmail: "press@shevynroberts.net",
-  tagline:
-    "Award-winning singer, songwriter, actress",
+  tagline: "Award-winning singer, songwriter, actress & recording artist",
 };
 
 export const SOCIAL = {
@@ -26,9 +25,9 @@ export const STREAMING = {
 
 export const BIO = {
   short:
-    "Shevyn Roberts is an award-winning singer, songwriter, actress from Houston, Texas. A Hollywood Music in Media Award winner for Best Pop Song and multi-time nominee, she has also been featured as one of Music Connection Magazine's “Hot 100 Unsigned Artists & Bands.” She has performed on major stages, including opening for Justin Bieber. Known for her dynamic stage presence and powerful storytelling, Shevyn delivers emotionally engaging performances that connect deeply with audiences.",
+    "Shevyn Roberts is an award-winning singer, songwriter, actress, and recording artist from Houston, Texas. A Hollywood Music in Media Award winner for Best Pop Song and multi-time nominee, she has also been featured as one of Music Connection Magazine's “Hot 100 Unsigned Artists & Bands.” She has performed on major stages, including opening for Justin Bieber. Known for her dynamic stage presence and powerful storytelling, Shevyn delivers emotionally engaging performances that connect deeply with audiences.",
   full: [
-    "Shevyn Roberts is a Houston, Texas–born award-winning artist whose career spans music and acting. she developed a commanding stage presence and deep audience connection early on.",
+    "Shevyn Roberts is a Houston, Texas–born award-winning artist whose career spans music and acting, with a commanding stage presence and deep audience connection.",
     "She gained national attention with her debut EP Superstitious and is a Hollywood Music in Media Award winner for Best Pop Song and multi-time nominee.",
     "She has shared stages with globally recognized artists including Justin Bieber and performed at large-scale events, delivering high-energy and emotionally compelling performances.",
     "She has appeared in television and film, including Days of Our Lives and Dead Ant.",
@@ -81,6 +80,14 @@ export const AWARDS = [
     title: "Music Connection Magazine",
     detail: "Hot 100 Unsigned Artists & Bands",
   },
+  {
+    title: "Major Stage Performances",
+    detail: "Opened for Justin Bieber",
+  },
+  {
+    title: "Television & Film Credits",
+    detail: "Days of Our Lives, Dead Ant",
+  },
 ];
 
 export const PRESS_QUOTES = [
@@ -121,6 +128,10 @@ export const HIGHLIGHTS = [
   {
     title: "Live Performance",
     detail: "Large-scale events with high-energy, emotionally compelling shows",
+  },
+  {
+    title: "Award-Winning Songwriter",
+    detail: "HMMA-recognized music with a strong pop foundation and Texas-rooted country direction",
   },
 ];
 
