@@ -33,7 +33,7 @@ export default function Gallery() {
           </a>
         </div>
 
-        <ul className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
+        <ul className="mt-12 grid grid-cols-2 gap-4 md:gap-6">
           {TILES.map((t) => (
             <li
               key={t.src}
@@ -44,24 +44,9 @@ export default function Gallery() {
                   src={t.src}
                   alt={t.alt}
                   fill
-                  sizes="(min-width: 768px) 33vw, 50vw"
+                  sizes="(min-width: 768px) 50vw, 50vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                 />
-              </div>
-            </li>
-          ))}
-          {[1, 2].map((i) => (
-            <li
-              key={`placeholder-${i}`}
-              className="relative flex aspect-square items-center justify-center rounded-xl border border-dashed border-white/15 bg-surface/60 p-6 text-center"
-            >
-              <div>
-                <span className="block font-display text-lg text-white/70">
-                  Press Photo
-                </span>
-                <span className="mt-1 block text-[10px] uppercase tracking-[0.24em] text-muted">
-                  Replace in /public/press-photos
-                </span>
               </div>
             </li>
           ))}

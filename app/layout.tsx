@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE.name}`,
   },
   description:
-    "Official Electronic Press Kit for Shevyn Roberts — award-winning singer, songwriter, actress, and six-time National Solo Dance Champion from Houston, Texas. Booking, press, and media inquiries.",
+    "Official Electronic Press Kit for Shevyn Roberts — award-winning singer, songwriter, actress, and recording artist from Houston, Texas. Booking, press, and media inquiries.",
   keywords: [
     "Shevyn Roberts",
     "EPK",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${SITE.name} — Official EPK`,
     description:
-      "Award-winning singer, songwriter, actress & six-time National Solo Dance Champion. Booking & press inquiries.",
+      "Award-winning singer, songwriter, actress & recording artist. Booking & press inquiries.",
     url: SITE.url,
     siteName: `${SITE.name} EPK`,
     images: [
@@ -57,8 +57,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${SITE.name} — Official EPK`,
-    description:
-      "Award-winning singer, songwriter, actress & six-time National Solo Dance Champion.",
+    description: "Award-winning singer, songwriter, actress & recording artist.",
     images: ["/images/cover-bye-bye.jpg"],
   },
   robots: { index: true, follow: true },
@@ -79,7 +78,7 @@ const jsonLd = {
   genre: ["Pop", "Country"],
   image: `${SITE.url}/images/cover-bye-bye.jpg`,
   description:
-    "Award-winning singer, songwriter, actress and six-time National Solo Dance Champion from Houston, Texas.",
+    "Award-winning singer, songwriter, actress and recording artist from Houston, Texas.",
   award: AWARDS.map((a) => `${a.title} — ${a.detail}`),
   sameAs: [
     SOCIAL.instagram,

@@ -11,20 +11,20 @@ export default function Press() {
           subtitle="Industry awards, nominations, and press coverage."
         />
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
+        <div className="mt-12 grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <h3 className="text-sm uppercase tracking-[0.24em] text-muted">
-              Awards & Honors
+              Awards, Honors & Credits
             </h3>
-            <ul className="mt-6 divide-y divide-line border-y border-line">
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2">
               {AWARDS.map((a, i) => (
                 <li
                   key={i}
-                  className="flex items-baseline gap-6 py-5"
+                  className="flex min-h-36 items-start gap-5 rounded-xl border border-line bg-surface p-5"
                 >
                   <span
                     aria-hidden
-                    className="font-display text-2xl text-white/30"
+                    className="font-display text-2xl leading-none text-white/30"
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>

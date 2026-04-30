@@ -5,7 +5,7 @@ import { SITE } from "@/lib/content";
 const BADGES = [
   "HMMA Winner — Best Pop Song",
   "Music Connection Hot 100",
-  "6× National Solo Dance Champion",
+  "Houston-Born Recording Artist",
 ];
 
 export default function Hero() {
