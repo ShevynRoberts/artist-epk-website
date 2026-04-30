@@ -52,7 +52,7 @@ export const RELEASES = [
   },
   {
     title: "TWO STORY TOWN",
-    image: "/images/two-story-town.jpg", 
+    image: "/images/E2FE7602-FD6B-476E-B079-E34949D43FD5.png", 
     spotify: "https://open.spotify.com/track/2SIdfR6wOasWpY5E2S2Xp0",
     apple: "https://music.apple.com/us/album/two-story-town/1541457123?i=1541457125",
   },
