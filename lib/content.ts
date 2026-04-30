@@ -5,7 +5,7 @@ export const SITE = {
   bookingEmail: "booking@shevynroberts.net",
   pressEmail: "press@shevynroberts.net",
   tagline:
-    "Award-winning singer, songwriter, actress & six-time National Solo Dance Champion",
+    "Award-winning singer, songwriter, actress",
 };
 
 export const SOCIAL = {
@@ -81,10 +81,6 @@ export const AWARDS = [
   {
     title: "Music Connection Magazine",
     detail: "Hot 100 Unsigned Artists & Bands",
-  },
-  {
-    title: "National Solo Dance Championships",
-    detail: "Six-Time Champion",
   },
 ];
 
