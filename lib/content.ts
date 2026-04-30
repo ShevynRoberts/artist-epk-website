@@ -5,7 +5,7 @@ export const SITE = {
   bookingEmail: "booking@shevynroberts.net",
   pressEmail: "press@shevynroberts.net",
   tagline:
-    "Award-winning singer, songwriter, actress & six-time National Solo Dance Champion",
+    "Award-winning singer, songwriter, actress",
 };
 
 export const SOCIAL = {
@@ -26,9 +26,9 @@ export const STREAMING = {
 
 export const BIO = {
   short:
-    "Shevyn Roberts is an award-winning singer, songwriter, actress, and six-time National Solo Dance Champion from Houston, Texas. A Hollywood Music in Media Award winner for Best Pop Song and multi-time nominee, she has also been featured as one of Music Connection Magazine's “Hot 100 Unsigned Artists & Bands.” She has performed on major stages, including opening for Justin Bieber. Known for her dynamic stage presence and powerful storytelling, Shevyn delivers emotionally engaging performances that connect deeply with audiences.",
+    "Shevyn Roberts is an award-winning singer, songwriter, actress from Houston, Texas. A Hollywood Music in Media Award winner for Best Pop Song and multi-time nominee, she has also been featured as one of Music Connection Magazine's “Hot 100 Unsigned Artists & Bands.” She has performed on major stages, including opening for Justin Bieber. Known for her dynamic stage presence and powerful storytelling, Shevyn delivers emotionally engaging performances that connect deeply with audiences.",
   full: [
-    "Shevyn Roberts is a Houston, Texas–born award-winning artist whose career spans music, dance, and acting. A six-time National Solo Dance Champion, she developed a commanding stage presence and deep audience connection early on.",
+    "Shevyn Roberts is a Houston, Texas–born award-winning artist whose career spans music and acting. she developed a commanding stage presence and deep audience connection early on.",
     "She gained national attention with her debut EP Superstitious and is a Hollywood Music in Media Award winner for Best Pop Song and multi-time nominee.",
     "She has shared stages with globally recognized artists including Justin Bieber and performed at large-scale events, delivering high-energy and emotionally compelling performances.",
     "She has appeared in television and film, including Days of Our Lives and Dead Ant.",
@@ -42,26 +42,25 @@ export const RELEASES = [
     title: "Bye Bye",
     image: "/images/cover-bye-bye.jpg",
     spotify: "https://open.spotify.com/track/5ZQRVJ9Lcs3wdHVidKrgIG",
-    apple:
-      "https://music.apple.com/us/album/bye-bye/1882879735?i=1882879736",
+    apple: "https://music.apple.com/us/album/bye-bye/1882879735?i=1882879736",
   },
   {
-    title: "I'm That Girl",
-    image: "/images/cover-im-that-girl.jpg",
-    spotify: "https://open.spotify.com/artist/",
-    apple: "https://music.apple.com/us/artist/shevyn-roberts",
+    title: "SOMEONE ELSE'S SON",
+    image: "/images/ECE5CF0B-CF7E-4202-BA7F-9B931CD19A60 (2).png",
+    spotify: "https://open.spotify.com/track/3YvY0X3E0u7R6p9uX7F5n6",
+    apple: "https://music.apple.com/us/album/someone-elses-son/1721543821?i=1721543822",
   },
   {
-    title: "Levitating (Remix)",
-    image: "/images/cover-levitating-remix.png",
-    spotify: "https://open.spotify.com/artist/",
-    apple: "https://music.apple.com/us/artist/shevyn-roberts",
+    title: "TWO STORY TOWN",
+    image: "/images/two-story-town.jpg", 
+    spotify: "https://open.spotify.com/track/2SIdfR6wOasWpY5E2S2Xp0",
+    apple: "https://music.apple.com/us/album/two-story-town/1541457123?i=1541457125",
   },
   {
     title: "If I Had It My Way",
     image: "/images/cover-if-i-had-it-my-way.jpg",
-    spotify: "https://open.spotify.com/artist/",
-    apple: "https://music.apple.com/us/artist/shevyn-roberts",
+    spotify: "https://open.spotify.com/track/6Zu7V7r5l7p6V7v6V7v6V7",
+    apple: "https://music.apple.com/us/album/if-i-had-it-my-way/1435856421?i=1435856422",
   },
 ];
 
@@ -82,10 +81,6 @@ export const AWARDS = [
     title: "Music Connection Magazine",
     detail: "Hot 100 Unsigned Artists & Bands",
   },
-  {
-    title: "National Solo Dance Championships",
-    detail: "Six-Time Champion",
-  },
 ];
 
 export const PRESS_QUOTES = [
@@ -96,7 +91,7 @@ export const PRESS_QUOTES = [
   },
   {
     quote:
-      "A true triple threat, Shevyn Roberts continues to make her mark across music, dance, and acting.",
+      "A true triple threat, Shevyn Roberts continues to make her mark across music and acting.",
     source: "Yahoo Finance",
   },
   {
