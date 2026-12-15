@@ -1,3 +1,4 @@
+import Motion from "@/components/Motion";
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -12,6 +13,7 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <>
+      <Motion />
       <Nav />
       <main id="main">
         <Hero />

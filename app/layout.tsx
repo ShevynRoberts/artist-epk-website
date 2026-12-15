@@ -1,21 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
 import React from "react";
 import { SITE, SOCIAL, AWARDS } from "@/lib/content";
 import "./globals.css";
-
-const sans = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const display = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-display",
-  display: "swap",
-  weight: ["500", "600", "700", "900"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -95,7 +81,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${sans.variable} ${display.variable}`}>
+    <html lang="en">
       <body className="font-sans antialiased">
         <a href="#main" className="skip-link">
           Skip to content

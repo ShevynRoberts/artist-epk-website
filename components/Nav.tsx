@@ -22,6 +22,14 @@ export default function Nav() {
     };
   }, [open]);
 
+  useEffect(() => {
+    const onResize = () => { if (window.innerWidth >= 1024) setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    window.addEventListener("resize", onResize);
+    document.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("resize", onResize); document.removeEventListener("keydown", onKey); };
+  }, []);
+
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
@@ -39,7 +47,7 @@ export default function Nav() {
           {SITE.name}
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
           {NAV_LINKS.map((l) => (
             <a
               key={l.href}
@@ -61,7 +69,8 @@ export default function Nav() {
           type="button"
           aria-label="Toggle menu"
           aria-expanded={open}
-          className="md:hidden"
+          aria-controls="mobile-navigation"
+          className="lg:hidden"
           onClick={() => setOpen((o) => !o)}
         >
           <span className="sr-only">Menu</span>
@@ -86,12 +95,13 @@ export default function Nav() {
       </div>
 
       <div
-        className={`md:hidden ${
+        className={`lg:hidden ${
           open ? "block" : "hidden"
         } border-t border-white/5 bg-bg/95 backdrop-blur-md`}
       >
         <nav
           className="container-x flex flex-col gap-1 py-6"
+          id="mobile-navigation"
           aria-label="Mobile"
         >
           {NAV_LINKS.map((l) => (
