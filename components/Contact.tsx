@@ -1,11 +1,13 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { SITE } from "@/lib/content";
 
 export default function Contact() {
   const [submitting, setSubmitting] = useState(false);
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setReady(true); }, []);
 
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -112,15 +114,16 @@ export default function Contact() {
 
           <button
             type="submit"
-            disabled={submitting}
+            disabled={!ready || submitting}
             className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-neon-gradient px-7 py-3.5 text-sm font-semibold uppercase tracking-[0.2em] text-white shadow-[0_8px_30px_rgba(255,45,135,0.35)] transition hover:brightness-110 disabled:opacity-60 md:w-auto"
           >
-            {submitting ? "Opening Mail…" : "Send Inquiry"}
+            {submitting ? "Opening Mail…" : "Open email draft"}
           </button>
           <p className="mt-3 text-xs text-muted">
-            Submitting opens your email client with a pre-filled message to{" "}
+            This opens your email app; you must send the message there. Recipient:{" "}
             {SITE.bookingEmail}.
           </p>
+          <noscript><p className="mt-3 text-xs text-muted">JavaScript is disabled. Please use the direct email link above.</p></noscript>
         </form>
       </div>
     </section>

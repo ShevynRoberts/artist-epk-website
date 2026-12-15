@@ -26,6 +26,7 @@ export default function Videos() {
                 src="https://www.youtube.com/embed/4OAwVGgFc_M"
                 title="Bye Bye – Shevyn Roberts (Official Music Video)"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                loading="lazy"
                 allowFullScreen={true}
                 className="absolute inset-0 h-full w-full border-0"
               />
@@ -35,6 +36,7 @@ export default function Videos() {
               <p className="mt-2 text-sm text-muted">
                 Official music video for the high-energy country pop breakup anthem.
               </p>
+              <a className="qa-stream-link" href="https://youtu.be/4OAwVGgFc_M?si=dsofKPdS8hqh4OMF" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
             </div>
           </div>
 
@@ -49,6 +51,7 @@ export default function Videos() {
                 src="https://www.youtube.com/embed/8bxjQ3h-Mrs"
                 title="Someone Else’s Son – Shevyn Roberts (Official Music Video)"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                loading="lazy"
                 allowFullScreen={true}
                 className="absolute inset-0 h-full w-full border-0"
               />
@@ -58,6 +61,7 @@ export default function Videos() {
               <p className="mt-2 text-sm text-muted">
                 Heartfelt country pop ballad about growth and relationships.
               </p>
+              <a className="qa-stream-link" href="https://youtu.be/8bxjQ3h-Mrs?si=xKUt-_hGcTwgjgzl" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
             </div>
           </div>
         </div>

@@ -15,14 +15,16 @@ export default function Hero() {
       id="top"
       className="relative flex min-h-[100svh] items-center overflow-hidden"
     >
+      <div className="hero-artwork">
       <Image
         src="/images/cover-bye-bye.jpg"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="object-cover object-[center_30%] opacity-60"
+        className="object-contain"
       />
+      </div>
       <div
         aria-hidden
         className="absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_30%,transparent_0%,rgba(10,10,11,0.55)_55%,#0A0A0B_95%)]"

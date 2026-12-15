@@ -1,0 +1,7 @@
+# UI-only redesign
+
+This version is based on the original GitHub source, not the earlier creative prototype. All content exports except BIO are unchanged. BIO contains the exact client-provided replacement biography. The downloadable EPK PDF is the previously requested biography update. Original music players, videos, track titles, press quotes, awards list, highlights, contacts and social destinations are unchanged. The original hero artwork, about logo, music art and four gallery tiles remain assigned to their original sections. All original public/attachment files except the requested EPK PDF have matching SHA-256 hashes. No new photos have been inserted.
+
+Visual changes: responsive editorial layout, pink/lilac/champagne palette, gradient lighting, subtle scroll entrance effects, reading progress, active navigation, pointer-responsive hero light, gallery overlay with previous/next and keyboard navigation, and reduced-motion support.
+
+Local development: `npm ci` then `npm run dev`. Before deployment run `npm run build` and test external streaming, navigation, gallery, biography expansion, booking and PDF download on mobile and desktop. TypeScript transpilation syntax check and original data/media comparison passed. A static visual snapshot was rendered using a compatibility renderer; it is not a full Next.js runtime test. npm dependencies were unavailable in the current environment. The original unused public/press-kit.zip is a text placeholder; the active download points to the EPK PDF. No deployment was performed.

@@ -9,14 +9,14 @@ export default function Music() {
         <SectionHeader
           eyebrow="Music"
           title="Latest Releases"
-          subtitle="Stream Shevyn's latest single across major platforms."
+          subtitle="Stream Shevyn’s music across major platforms."
         />
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           <div className="overflow-hidden rounded-2xl border border-line bg-surface">
-            <div className="flex items-center justify-between border-b border-line px-5 py-3">
+            <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3">
               <span className="text-xs uppercase tracking-[0.22em] text-muted">
-                Spotify
+                Spotify · Someone Else’s Son
               </span>
               <a
                 href={SOCIAL.spotify}
@@ -33,15 +33,15 @@ export default function Music() {
               height="232"
               loading="lazy"
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              title="Spotify player — Bye Bye"
+              title="Spotify player — Someone Else’s Son"
               className="block"
             />
           </div>
 
           <div className="overflow-hidden rounded-2xl border border-line bg-surface">
-            <div className="flex items-center justify-between border-b border-line px-5 py-3">
+            <div className="flex items-center justify-between gap-3 border-b border-line px-5 py-3">
               <span className="text-xs uppercase tracking-[0.22em] text-muted">
-                Apple Music
+                Apple Music · Bye Bye
               </span>
               <a
                 href={SOCIAL.appleMusic}
@@ -88,6 +88,7 @@ export default function Music() {
                   <p className="text-xs uppercase tracking-[0.18em] text-muted">
                     Single
                   </p>
+                  <a className="qa-stream-link" href={r.apple} target="_blank" rel="noopener noreferrer" aria-label={`Listen to ${r.title} on Apple Music`}>Apple Music ↗</a>
                 </div>
               </li>
             ))}
