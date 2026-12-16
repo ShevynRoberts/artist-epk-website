@@ -36,7 +36,6 @@ export default function Hero() {
 
       <div className="container-x relative z-10 pt-28 pb-16 md:pt-32 md:pb-24">
         <div className="max-w-3xl">
-          <span className="eyebrow text-white/80">Official EPK</span>
           <h1 className="h-display mt-5 text-[clamp(3rem,9vw,6.5rem)]">
             Shevyn <span className="neon-text">Roberts</span>
           </h1>
